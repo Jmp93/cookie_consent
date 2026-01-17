@@ -15,3 +15,6 @@ https://cookie-consent-sc.netlify.app/
 * **Modal Logic:** Managed `display` states and z-index to ensure the modal remains the primary focus.
 * **Event Handling:** Disabled "Close" buttons until specific actions were met to guide user behavior.
 * **Form Logic:** Handled form submission events within a modal environment.
+
+## 📸 Preview
+![App Screenshot](screenshot.png)
